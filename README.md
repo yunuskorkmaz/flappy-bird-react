@@ -1,10 +1,20 @@
 # Flappy Bird (React)
 
-React ve MobX ile yazılmış Flappy Bird denemesi. `start` ile oyun başlar, oyun alanına tıklayınca kuş zıplar.
+React ve MobX ile yazılmış Flappy Bird denemesi.
 
-Demo: https://yunuskorkmaz.github.io/flappy-bird-react/
+**Canlı demo:** https://yunuskorkmaz.github.io/flappy-bird-react/
 
-## Kurulum
+## Özellikler
+
+- Tıklayınca zıplama
+- Borular arasından geçtikçe skor
+- Başlat ve durdur düğmeleri
+
+## Teknolojiler
+
+React 17, MobX 6, Create React App.
+
+## Kurulum ve çalıştırma
 
 ```sh
 yarn
@@ -13,15 +23,15 @@ yarn start
 
 react-scripts 4 kullanır; Node 17 ve üzerinde `NODE_OPTIONS=--openssl-legacy-provider` gerekir.
 
+## Test
+
+Otomatik test yok.
+
 ## Ekran görüntüsü
 
-<!-- docs/screenshot.png ya da GIF ekleyin: ![Ekran görüntüsü](docs/screenshot.png) -->
+<!-- ![Ekran görüntüsü](docs/screenshot.png) -->
 _Eklenecek._
 
-## Teknolojiler
+## Durum ve lisans
 
-React 17, MobX 6, Create React App.
-
-## Lisans
-
-Bu repoda lisans dosyası yok.
+Deneme projesi. Lisans dosyası yok.
